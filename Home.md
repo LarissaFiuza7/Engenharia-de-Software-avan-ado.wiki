@@ -21,8 +21,6 @@ Esta é a documentação oficial do projeto **MinasMoveVidas**, uma plataforma S
 
 ## Diagrama de Processos
 
-```
-
 ```mermaid
 graph TD
     A[Início: Usuário acessa MinasMoveVidas] --> B{Login/Cadastro?}
