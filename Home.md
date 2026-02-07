@@ -19,5 +19,4 @@ Esta é a documentação oficial do projeto **MinasMoveVidas**, uma plataforma S
 ## Status do Projeto
 **Fase atual**: Modelagem de componentes e processos de negócio
 
-## Diagrama de Processos
 
